@@ -2,7 +2,7 @@
 
 - DB có 2 user và 50 posts được random ngẫu nhiên cho mỗi user
 
-- URL chính là origin/api/posts
+- URL chính là :origin/api/posts/...
 - Để test pagination thì URL là origin/api/posts?\_page=1&\_limit=20
   - Mặc định \_limit = 20
   - Mặc định \_page = 1
